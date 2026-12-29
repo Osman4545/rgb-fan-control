@@ -1,0 +1,3 @@
+PySide6>=6.6
+openrgb-python>=0.3
+pyinstaller>=6.0

@@ -1,0 +1,16 @@
+KURULUM
+1. python.org'dan Python 3.11 veya üstünü kurun.
+2. build.bat dosyasını çalıştırın (ilk seferde internet gerekir).
+3. EXE: dist\RGB FAN CONTROL.exe
+4. openrgb.org'dan OpenRGB'yi kurun, açın, "SDK Server" sekmesinde Start Server'a basın (port 6742).
+   Aygıt görünmezse OpenRGB'yi yönetici olarak çalıştırın.
+5. Uygulamada aygıtı seçin ve "Fanı test et" düğmesine basın.
+
+H81 VE FAN UYUMLULUĞU
+- H81 anakartların çoğunda RGB başlığı yoktur; kendi modelinizin kılavuzundan kontrol edin.
+- Fan yalnızca 4 pin fan başlığına veya Molex'e bağlıysa rengi yazılımla değiştirilemez.
+- Fanda 4 pin 12V RGB veya 3 pin 5V ARGB kablosu varsa OpenRGB destekli bir USB RGB kontrolcü gerekir.
+  Desteklenen modeli satın almadan önce openrgb.org listesinden kontrol edin.
+- 5V ARGB fişini asla 12V başlığa takmayın; LED'ler yanar.
+- Kendi kumandalı / özel kontrolcülü fanlar çoğunlukla desteklenmez.
+- Efektleri uygulama üretir: uygulama kapanınca animasyon durur.
